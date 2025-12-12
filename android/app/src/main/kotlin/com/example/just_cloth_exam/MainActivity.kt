@@ -1,0 +1,5 @@
+package com.example.just_cloth_exam
+
+import io.flutter.embedding.android.FlutterActivity
+
+class MainActivity : FlutterActivity()

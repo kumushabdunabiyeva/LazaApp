@@ -1,0 +1,222 @@
+{
+    "cloths": [
+        {
+            "name": "Feliza",
+            "rating": 3.5,
+            "image": "data:image/png;base64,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",
+            "description": "",
+            "location": "Tashkent, Uzbekistan",
+            "phone_number": "+998 97 770 07 70",
+            "catigories": [
+                {
+                    "name": "Kofta",
+                    "price": "50$",
+                    "image": "https://plus.unsplash.com/premium_photo-1701204053837-91b670e02f37?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE1Mnx8fGVufDB8fHx8fA%3D%3D"
+               ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+            },
+                {
+                    "name": "Palto",
+                    "price": "150$",
+                    "image": "https://plus.unsplash.com/premium_photo-1758611683182-76b3f7d6da28?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE4fHx8ZW58MHx8fHx8"
+                ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                }
+            ]
+        },
+        {
+            "name": "Selfie",
+            "rating": 4.4,
+            "image": "data:image/png;base64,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",
+            "description": "",
+            "location": "Tashkent, Uzbekistan",
+            "phone_number": "+998 99 123 23 33",
+            "catigories": [
+                {
+                    "name": "rubashka",
+                    "price": "15$",
+                    "image": "https://plus.unsplash.com/premium_photo-1693221161783-b00475661aa9?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI1OHx8fGVufDB8fHx8fA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "shim",
+                    "price": "80-90$",
+                    "image": "https://plus.unsplash.com/premium_photo-1671117131083-33d33ae6cbc7?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI3MHx8fGVufDB8fHx8fA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "shapka",
+                    "price": "9$",
+                    "image": "https://plus.unsplash.com/premium_photo-1673481766877-d277783330b0?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE5NHx8fGVufDB8fHx8fA%3D%3D"
+                ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                }
+            ]
+        },
+        {
+            "name": "Just",
+            "rating": 4.5,
+            "image": "https://static.tildacdn.com/tild3364-3834-4134-b762-626135643034/just.png",
+            "description": "",
+            "location": "Tashkent, Uzbekistan",
+            "phone_number": "+998 97 770 07 70",
+            "catigories": [
+                {
+                    "name": "Kurtka",
+                    "price": "150-200$",
+                    "image": "https://plus.unsplash.com/premium_photo-1713586578487-7c5b7d9da96d?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDIzNHx8fGVufDB8fHx8fA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Kastyum",
+                    "price": "70-80$",
+                    "image": "https://plus.unsplash.com/premium_photo-1675186049366-64a655f8f537?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2xvdGhlc3xlbnwwfHwwfHx8MA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                }
+            ]
+        },
+        {
+            "name": "Zara",
+            "rating": 4.9,
+            "image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAMAAAAJbSJIAAAAilBMVEXy8vIAAAD09PT6+vr39/fw8PD9/f0EBATBwcFVVVW7u7v////R0dG3t7ft7e02NjY+Pj4tLS0gICDh4eGCgoKlpaVhYWHn5+eenp6rq6sTExPX19cZGRk0NDRJSUlcXFxwcHBQUFDLy8smJiZvb2+WlpZ6enqLi4s9PT1lZWUWFhZ9fX2GhoZFRUUU75BfAAAP3ElEQVR4nO1ci3bquA5NZCcBQkOBQngVSnm0PaX//3tXdl6S44SQnrVm5i7vO2uGWxzb25YlWVLwPAcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHBwcHB4f/CwBAp1bqX2Zz8KTX9rhubP++y6gAotPkWrvIJkz6KT4aXWcNc3rVV8F+YEwB6k9ZB+42v+G77NTQCimECBHiHuotgoKHWPkHOoXAs3ZgDCJlN7nxYODvZd9dBFhfr2/n8/lruTxkGA7xH8RxjzgOS+gvl8uvry9s/na9vnzIYtBw6vsp3VK5fvs6lA/hU9ljb+p/V3z05fZxWS3Wo/e5DGWLDGcQZ9/f9iQYgPjxrdjMptPp60TjFT9OT7uN0eRDBNmwMPYjf0E3UZ6fs0c/p7WeI/5/X18GqRQQNDJA/tjsGvZjiOvzSgdVH/aXwTZNE3V4ZA59jgLvD5vnLikEJ7ypmcZkUp7ASasnw0HVc+S/zrFjRJrO5+PBolzc4yppISCfVJvmJbjHcFZNGmcxvaSxJlSKPX7ItFA2UMVwLXI2kMzUs2OuXXP9NaAPPce6Y/UvHETGyepPNqzvv81FgzLyxFA1WPc9h2JHxWcNoqmhBycmYLPyFCoWOM3qWNLHGMMf3jsqpORWStBbKm3nEWCuvz40zewew3BX8XuxDpFDXPLVzjGSBfVwqf9wQkGuz48z5LKodlMMovJ8XKz6ElbZw/OemxhuSoKjtlWCxGcMjyJfCwiCXMQHEoJ2hvv6aQM5zw+pkuK5rC9x+JnN7yL6HcWwGH2zbRUD8UYPoTp1+ReBXOR//RIWGbvHEBXJlizdQIDhBsBWs4/8acNBvcuw6HwrahtAxxnTQxj553I5QB6LPwd1KeMMj7H5vYJYlBRL/UW+/agtaj+G6Ba1Gt1nwhA/pWVjXOMC67quuc8QH4mfSc8D3gnArGD43U/X6HOohLy1lVj7DKS5XJXcLerOYBhalxHeaaM5O26y6mDTugftDO0HpJqBl8zoHPyoNBS4ATsyuXt7aGfoyT1pxM+bOv/FCo5+wfCO15efhRJPsjizgawOaOSvajeAbgyBiQjx/wIIyBeHPp4baJ/mpU1NoXKbsw3EiVZmQXzT5Q/Nfjoy9GirTQJFMwDmSKXQQ1DDk1W6yOjonZ+5Ih1XA0FyolPYmtq02zn04mPVvXbi8xWEcMh3t4ecxriHX3GroUBFwLyZqyDfUQaRfzOVZcc9LPyWDKdSFLj0+Ps+2lRd7d7vnMJJddQiveOVqQi/mLM6rc29E0OlMekijotmRFFrhTPvI6VT/9T6GJQ+i2aI6oQsZKYIyNwGRl8dGSqjSnq5FJoMF5fh0kNMkeFb695Dwq+sMzoIKoJvtolvhrrruodcGg/5GEicnUO0JA8TVAyfmqM8oJUlE5SBJN/K46RySDSME13zaRrOYco6eS3iPy++d2Tf9IhIiWm7Mcxd/5Ih91vm/ipcs000lqsTQ1TNaUR7UfZC/333FjJzgXbtUYIgXv3WSKc8cEVKDAte7i5+IlNmSYZ8Ch2tBSQ72i53e/Hhdwh2jPvDNygQk5nV4S8IEiWnlvmFqZl4Nww98UUZqiWgB/X+7cnCMMr2EO2wBHll3Ad34nL1vsPPnzaGQAw6Us3FJwd6bCMJxDdWTS6yhWHjUJxhZnQCz78JIHcXhUP4aOA0/Fy2hbmYPTJChgEqggT9N0FXH801VTadGbJQ5VAPI5+UigDDYqQPEsTnr42H11Rx/oQ1BS+6qrg3EiXeN7+otsZpSLOUmaQsqCWOPyqoIZm/86jnBkF4NY00+5KrGe78SKUIQN//qTJg6s6IJjaew5R1kY0zz5wLYNr8Uc8NbyfCEj/KBzamrgIxFOFXpLU/wCdtNgsaz2EDQ+5/4mkXOqK6yiUyPLBNnDfN93EE8mhaCiaAHl71deRXBRpJM+ITdGRI1zIqrpnhdKiPrQpFR8yl+2WmrZy/OulMzXywWySItb/NuKCMUYZLYtc5w8/GPaR2fabvh6hD85Csuj2S/vt4bg0UqaVQSjJgZgA9tp+cMhieW/ogQ7yB0iDCWhMTNz/J+2GRzF6em50gl70I/TF6AFSwfV0MJWkUQkUEy4Ydz2H8yURAY3MtZEa5HaT7njG3OkXDUjwbOQdAjw1sbaPcnFkYNkppUjwb+ZOk8tjKWAYLJGz+kqYJv3yGseFLhLtDdRUnnlt2R36IYWXy8Cyk2d1QfEVh4f+BuLGpDP6KmEoWw/T9sxFkQu1HgntixBpfSp3UjSGUedR9KRdUsUniueEKfvXOllYIALjyYElshfC7ElKldpi6I4GW+wyBWJu3oqYDTzaJamnPjfT/qOdmY8jToXRX8jGDDc07g/J+SPNxIUec4cSqI6SKdCmLFw2ybLdyRo8012h6bpb0waPAuyezslOzakJ7bPQPXKhfujOEcJRHuG4J7mCgR0ePjTr5YMbcfs8Q5ab0MXRq0bi5oycVxcw6AitJmJVqkF6tTIbKNRPbc/btVae5M48PxIpKIn4Kjz73rn7LkC5ZpC7uZqA3UfdAtiY88D/Ibaexh3GYQRXXSAnp+JJVKxzXKZV5LzwN+UVL8ljJnUTSfeR562Lp8VgZJkgpAqPsyVB3+Q7zPYw+JyVep6dd3niYxEISfx0qj638U+JT/M5zA5rR0lMwb5B4IdnvDZsEIVF3+N/c4+IMN6dZiU21J7vl7R1C0qFS1MasxJmt4O88N5ATJhJ+Yko92qeFOQQeHaqbcnXHpXQYA4EXJNv1LXdXNucR6Cy5+if4U1tU4Ba3NZd0F3LBL001Mp681Ap4MnVXPTasM8TzHAIDLqaQ78v8wT8faRaEAVNRa/Bo3C8IAqQbxnBiHkKVdFyaVQlFYU+JuWdj6FXssqeU4tzuc5Xt3/Tfw+WmvkXhC+kpUiGw3hQF6SorIqktwthUBAqGusvSG4aUNsRLda2Cfng2QncoQY/NbKJrMkj/y1qqsjtY9C5SiVezr/A7qh1NqC4IGaZxZ4ZIceDnNSX+1YsXljA8mk4WK/mF5xYOuZqpJT0DL4hslYLAbiN5cUg3hig4WTxB7eRpdHq2xESVF0Antu6nTdFSjHj06aXOBZuMbd0b6u6mjmpXhl5IQ9v1egDPM7Olx751btIoCDXtktqrw856fYGElmei56a6Y6xbGCr9RvbH1oykwhXm/QgaVs0Sf1WKYGVfPxpPyfNwnRkG1O37UzvmemR+3+njuWG3LHSBrrJFXNBcNiSbjYT/OTQlt4Uhc/v8t9BSdWF4bhNLGd19ioJd8yKbcwRyv9fldZlFpwgETxcnYJTdNjPEDmM2cF5oy/wDwdNQPercpGFz/Jpd9/RaP8VQ1EZLhviDPf8kOzNUIcnKY4j8H0n7zj+G5BIa9fHcAG/WRpBbmsICymP7VnX26/UTx3q9WHFLMxTeAwxZ7ZG/qvW+Xlxe2PQ2D++hofi0vjebBCB4iZsJIw3QnaEnjdKy+/0/HnOTTNv7m6Q2H1DlQ6NxM2gwQyUgHmHIYzGXrS7rL6Hq+7cjnil6NOZmJFj8NdSyPADh9UdUV4MawiPtYSpYNPwOwwUbfivrvYM4sDbJI/ngen3es7X2PmlNUQJlpC6qojtDXqBoubN5Hj/WkfLculMEFbdmW2ivBRugl9MSVafxfVXWGy9ol+0MO9SVgMeM2fEhMVWFusxeW3VxfDxU8WxbLzS+j3c+6M3wbHVZwm/mNs9b3iaqgb4AxXMPdBYpKQlCy2FKEpg1eKPODM04hf0NEsndpssDfg0/BVEtyJ0PsPDp3q1qy4DHmS3ykSnIdobsGtJ0d5CvtPvX7qoGJD2DkboY2E6b/CE3Q1RN47r7yAx3FLFSkXsM6Rx+rDco5XBQWK9x1geN/JW1mk9HEqgzOLa5hmAkrfru4cTe0rgldq5zMyo6/KPVIoD82NB8ycDKEOqvHPZhOG1oyi1u1DEgFaAlNcytdRKCxfLxUNrce8HlqC/DWYOWNEyiJSRmferdp9UeTS9sYjMaIhIv9gsMD5z2Zbix3oI9HvCKlOd2dxdVsGHCnmryhsSVlW3Fn1aGjS/e3mNoHOAmhsYtMbW8E1iD4RH6K/vFCwIW4FJXbusemt39ZYY8q9Ip5qZfLSRb+AoN/srIT4h1UC6oTdMYoZDuDMe8cWNAVM6o1d/fvweblQ6NrxfFQ1KoCfqtPKuUejEvROvEEMyYeXMWVHzwbOk9gp5RouovY3vXuNW1ijWrlKpXeR7VNKCPdReGqCL4hD/uiCl49MUb44URigDXuDgaqmJCv05kY6h8ocf3MDBNcnOBPchn7rm18zNKqtQr2Q2hQrn/zjPP6mKc5W8awl3h2beiZQ9VvJSrkFo6oYShytpf+QFlKdjSNa7yvOKDl8nM7toZgsfn2mUPIZi98ALA90aGhufWXucGIXsJPWp+vURcZrL87RbxnolUwx6CxwrRuuwh2oq5ILom8s1fSyGgNbXRvWwp9xDsoQuNeIaXsSBzEEqT1MQQZdima1r2ULw9x5DQ3OxTi2Hhntug5Q4FRqqhuQIArdW8+PmIKirWFHY2Q8v3GQIyUqVP1Vvdl+YfbAFS2h+1v1tqWtll3BSEES95ngDEvIobNzIUU9smtuYP1QuikkjpsvHVBVRLfGNasqWh8RJ6o5VFj22hsxUypUnwxtSBtF4whk21+p446riMfu2/mFFAXCsj8m54bta4nIZ44mrm1hidQ/ueSpDh9sriVY0MTTeilSEOmmaeVCCJ4isDKSitLGuvfoCDSchPszY98USAFLIB8XEP88FtZ4Tt6wyLfEpMX0AvGcZFqqVsnrWPL342NMS5iKhhSpsv58+55wJ5oiY+c8+NZHHoZMAQpZNKuDw9jSxA5cVD/gVDQ3xwGbIHBl+W5q+LbIBB6RzNBzqls5hG6yf15FwXteeFGdNUHwyBCuiclbyU3T/xG9p1UE6UOQrw8/w5mbzqH0lSv5OkfyhJ9R4RbDKo31TSqCrTJp9T07MC8b07nXRt13RS9Isdn7I/lkU/xXNiOcMvdrvN6ZRtCd6FwoFqFul/LuPtdnDLSle0Hb7N8j4nn88Ek2Ko6e6JvxRS/dxWEARKjSZJoj5qkIb60FvyCJbMTfb7QRDkD5S9BdhzmWUpj3v2QIJjJ0mQfRFI/dNDdIeqH3Upc4merOcX86Qmm5Ax73JI9rHWwsvHs16dinl79SRxUKV0ipXLkj9VksfTbWT8fjm8Kpt32n/n9W5kxvoJ9u4RX+X6tP6FACkgRQTyL70D9G8D6M1v+zXC/z7KMup/dhoODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODg4ODv8Z/A+7ccgbVLOQCQAAAABJRU5ErkJggg==",
+            "description": "",
+            "location": "Tashkent, Uzbekistan",
+            "phone_number": "+998 97 777 77 77",
+            "catigories": [
+                {
+                    "name": "Yupka",
+                    "price": "25-30$",
+                    "image": "https://plus.unsplash.com/premium_photo-1671718111927-4b40f0ca9240?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDY0fHx8ZW58MHx8fHx8"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Sharf",
+                    "price": "15-19$",
+                    "image": "https://media.istockphoto.com/id/2184220683/photo/woman-in-coat.jpg?s=612x612&w=0&k=20&c=s4RB-HJbfKG1Uy9bjkCEGk9E14MR33uHtvX9myrYpLo="
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Tufli",
+                    "price": "200$",
+                    "image": "https://plus.unsplash.com/premium_photo-1739612423008-9b1342a7eeec?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI2fHx8ZW58MHx8fHx8"
+                ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Sapog",
+                    "price": "200-300$",
+                   
+                    "image": "https://plus.unsplash.com/premium_photo-1673977132875-0c6ec5153b59?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDV8fHxlbnwwfHx8fHw%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                }
+            ]
+        },
+        {
+            "name": "Louis Vuitton",
+            "rating": 4.9,
+            "image": "data:image/png;base64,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",
+            "description": "",
+            "location": "",
+            "phone_number": "",
+            "catigories": [
+                {
+                    "name": "Sumka",
+                    "price": "111$",
+                    "image": "https://plus.unsplash.com/premium_photo-1673384389943-d891095cd331?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDczfHx8ZW58MHx8fHx8"
+                ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Krasofka",
+                    "price": "150-170$",
+                    "image": "https://plus.unsplash.com/premium_photo-1695844418742-74b767c1ba70?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI5NHx8fGVufDB8fHx8fA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Jensi shim",
+                    "price": "80$",
+                    "image": "https://plus.unsplash.com/premium_photo-1737659209063-32e2b1a385a5?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDMzNnx8fGVufDB8fHx8fA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                }
+            ]
+        },
+        {
+            "name": "Dior",
+            "rating": 5.0,
+            "image": "data:image/png;base64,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",
+            "description": "",
+            "location": "Tashkent, Uzbekistan",
+            "phone_number": "+998 97 666 16 36",
+            "catigories": [
+                {
+                    "name": "Kepka",
+                    "price": "10$",
+                    "image": "https://plus.unsplash.com/premium_photo-1697750339429-14711ac344a5?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDM4M3x8fGVufDB8fHx8fA%3D%3D"
+                ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Xudi",
+                    "price": "70$",
+                    "image": "https://plus.unsplash.com/premium_photo-1755534537396-fa433624ca2f?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0NXx8fGVufDB8fHx8fA%3D%3D"
+                ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Spartifka",
+                    "price": "120$",
+                    "image": "https://plus.unsplash.com/premium_photo-1673356302140-0251630b1d8f?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI3M3x8fGVufDB8fHx8fA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Longsliv",
+                    "price": "50$",
+                    "image": "https://plus.unsplash.com/premium_photo-1673758901314-e7713530062d?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDI0OHx8fGVufDB8fHx8fA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                }
+            ]
+        },
+        {
+            "name": "Puma",
+            "rating": 4.9,
+            "image": "data:image/png;base64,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",
+            "description": "",
+            "location": "Tashkent, Uzbekistan",
+            "phone_number": "+998 97 777 77 77",
+            "menu": [
+                {
+                    "name": "Ochki",
+                    "price": "200$-300$",
+                    "image": "https://plus.unsplash.com/premium_photo-1692809752285-29e406668ff1?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDQ3Nnx8fGVufDB8fHx8fA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Dvoyka",
+                    "price": "500$",
+                    "image": "https://plus.unsplash.com/premium_photo-1758698146020-141845c5823d?w=300&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDMwMnx8fGVufDB8fHx8fA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                },
+                {
+                    "name": "Vetrofka",
+                    "price": "98$",
+                    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2xvdGhlc3xlbnwwfHwwfHx8MA%3D%3D"
+                 ,"description":"The Nike Throwback Pullover Hoodie is made from premium French terry fabric that blends a performance feel with Read More.."
+               ,"size":"S M L XL 2XL"
+                }
+            ]
+        }
+    ]
+}
